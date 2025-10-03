@@ -1,6 +1,9 @@
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
+> ## Table of Contents  
+>> [Headers](#headers)  
+>> [Emphasis](#emphasis)  
+
+
+***
+   
 <a name="headers"/>
 ## Headers
