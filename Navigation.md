@@ -1,6 +1,6 @@
 > ## Table of Contents  
->> [Headers](#headers)  
->> [Emphasis](#emphasis)  
+> [Headers](#headers)  
+> [Emphasis](#emphasis)  
 
 
 ***
