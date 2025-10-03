@@ -4,10 +4,5 @@
 | [Emphasis](#emphasis) |
 |   | 
   
-  
-
-
-***
-   
-<a name="headers"/>
 # Headers
+<a name="headers"/>
