@@ -60,7 +60,9 @@ Welcome to the NGL-for-MPC-Documentation wiki!
  ## Syntax : 
 > `movesens xvalue yvalue wvalue parametar exit`
   ### Penjelasan : 
-**value** - Kecepatan yang akan diberikan ke robot (cm/s)
+**value** - Kecepatan yang akan diberikan ke robot (cm/s).
+
 **parameter** - Peripheral yang akan digunakan oleh robot untuk berhernti atau mengakhiri gerakan movesens. Peripheral tersebut adalah sensor jarak yang dideklarasikan dengan huruf d dan sensor garis yang dideklarasikan dengan huruf l(L). Untuk memilih sensor mana yang dipakai sebagai acuan maka dideklarasikan dengan angka setelah abjad. Contoh : d3, maka sensor yang dipakai adalah sensor jarak kelima. l2 maka sensor garis yang dipakai adalah sensor garis kedua. 
+
 **exit** - Nilai yang ingin menjadi syarat berakhirnya perintah/fungsi movesens, jika menggunakann sensor jarak maka gunakan jarak (cm). Jika menggunakakan snsor garis maka gunakan bilangan biner 0 / 1
 
