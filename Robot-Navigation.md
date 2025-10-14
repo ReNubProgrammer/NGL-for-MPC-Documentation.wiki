@@ -10,7 +10,7 @@
     </thead>
     <tbody>
         <tr>
-            <td>L1 Name</td>
+            <td>Balance Position</td>
             <td>L2 Name A</td>
             <td>L3 Name A</td>
         </tr>
@@ -24,14 +24,6 @@
     </tbody>
 </table>
 
-
-| Table of Contents | |
-|:---|---|
-| [Fungsi Kerja](#fungsi-kerja)   | |
-| [A. Call](#call) | |
-| [B. Delay](#delay)  | | 
-| [C. Stop](#stop) | |
-| [D. Jump](#jump) | |
 | [Fungsi Robot](#fungsi-robot) | |
 | [A. Move](#move) | |
 | [B. Movesens](#movesens) | |
