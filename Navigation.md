@@ -2,7 +2,10 @@
     <thead>
         <tr>
             <th colspan=2>Table of Contents</th>
-            <th>Layer 2</th>
+        </tr>
+        <tr>
+           <th>Chapters</th>
+           <th>Subchapters</th>
         </tr>
     </thead>
     <tbody>
