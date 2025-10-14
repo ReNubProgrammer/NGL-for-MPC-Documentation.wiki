@@ -1,45 +1,48 @@
 <table>
-    <thead>
+<thead>
         <tr>
-            <th colspan=3>Table of Contents</th>
+            <th colspan=2>Table of Contents</th>
         </tr>
         <tr>
            <th>Chapters</th>
-           <th colspan=2>Subchapters</th>
+           <th>Subchapters</th>
         </tr>
     </thead>
     <tbody>
+    <!--- Balance Position --->
         <tr>
             <td rowspan=2>Balance Position</td>
+            <td>Item1</td>
         </tr>
         <tr>
-            <td>Object Manipulation</td>
+            <td>Item2</td>
+        </tr>
+    <!--- Odometry --->
+        <tr>
+            <td rowspan=3>Odometry</td>
+            <td>Item1</td>
         </tr>
         <tr>
-            <td rowspan=2> Image Processing</td>
+            <td>Item2</td>
         </tr>
         <tr>
-            <td rowspan=3>Object Manipulation</td>
+            <td>Item3</td>
+        </tr>
+    <!--- Image Processing --->
+        <tr>
+            <td rowspan=2>Image Processing</td>
+            <td>Item1</td>
         </tr>
         <tr>
-            <td>Tes 1</td>
-            <td>Tes 2</td>
-            <td>Tes 3</td>
+            <td>Item2</td>
+        </tr>
+    <!--- Image Processing --->
+        <tr>
+            <td>Object Manipulator</td>
+            <td>Item1</td>
         </tr>
     </tbody>
 </table>
-
-| [Fungsi Robot](#fungsi-robot) | |
-| [A. Move](#move) | |
-| [B. Movesens](#movesens) | |
-| [C. Movevel](#movevel) | |
-| [D. Fklift](#fklift) | |
-| [E. Linefol](#linefol) | |
-| [F. Bal](#bal) | |
-| [G. Balref](#balref) | |
-| [H. Scan](#scan) | |
-| [I. Color](#color) | |
-| [J. Rstheading](#rstheading) |
 
 Welcome to the NGL-for-MPC-Documentation wiki!
 
