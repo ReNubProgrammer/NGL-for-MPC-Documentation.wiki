@@ -1,11 +1,11 @@
 <table>
     <thead>
         <tr>
-            <th colspan=2>Table of Contents</th>
+            <th colspan=3>Table of Contents</th>
         </tr>
         <tr>
            <th>Chapters</th>
-           <th>Subchapters</th>
+           <th colspan=2>Subchapters</th>
         </tr>
     </thead>
     <tbody>
