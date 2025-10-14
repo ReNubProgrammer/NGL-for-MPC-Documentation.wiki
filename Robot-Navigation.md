@@ -18,6 +18,14 @@
         <tr>
             <td rowspan=2> Image Processing</td>
         </tr>
+        <tr>
+            <td rowspan=3>Object Manipulation</td>
+        </tr>
+        <tr>
+            <td>Tes 1</td>
+            <td>Tes 2</td>
+            <td>Tes 3</td>
+        </tr>
     </tbody>
 </table>
 
