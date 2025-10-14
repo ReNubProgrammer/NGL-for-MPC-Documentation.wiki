@@ -62,11 +62,8 @@ Untuk menentukan nilai positif atau negatif, letakkan robot di tengah koordinat 
 ```
 move xvalue yvalue wvalue
 ```
-
-### Penjelasan: 
-**value** - Jarak yang akan ditempuh oleh robot (cm).
-
-***
+Penjelasan: 
+```value``` - Jarak yang akan ditempuh oleh robot (cm).
 
 <a name="movesens"/>
 
