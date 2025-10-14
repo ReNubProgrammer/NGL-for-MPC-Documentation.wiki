@@ -53,7 +53,7 @@ Fungsi robot berisi berbagai perintah yang dapat menjalankan dan mendapatkan dat
 
 ## A. Move
 Move merupakan perintah yang dibuat untuk menggerakkan robot berdasarkan jarak. Satuan setiap nilai yang diberikan adalah centimeter (cm).
-Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat kartesius: x (maju/mundur), y (kanan/kiri), dan w (omega untuk rotasi). /n
+Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat kartesius: x (maju/mundur), y (kanan/kiri), dan w (omega untuk rotasi). \n
 Untuk menentukan nilai positif atau negatif, letakkan robot di tengah koordinat kartesius di mana bagian depan sejajar dengan sumbu x positif. Nilai x positif untuk maju, negatif untuk mundur; y positif untuk kanan, negatif untuk kiri; w negatif untuk rotasi searah jarum jam.
 
 ### Syntax:  
