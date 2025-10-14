@@ -1,6 +1,6 @@
 
 
-| Table of Contents |
+| Table of Contents | |
 |---|---|
 | [Fungsi Kerja](#fungsi-kerja)   | |
 | [A. Call](#call) | |
