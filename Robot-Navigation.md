@@ -1,7 +1,7 @@
 <table>
 <thead>
         <tr>
-            <th colspan=2>Table of Contents</th>
+            <th colspan=2 align="left">Table of Contents</th>
         </tr>
         <tr>
            <th>Chapters</th>
