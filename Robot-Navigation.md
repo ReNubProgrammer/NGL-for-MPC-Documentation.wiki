@@ -10,9 +10,10 @@
     </thead>
     <tbody>
         <tr>
-            <td>Balance Position</td>
-            <td>L2 Name A</td>
-            <td>L3 Name A</td>
+            <td rowspan=2>Balance Position</td>
+            <td rowspan=3>Odometry</td>
+            <td>Object Manipulation</td>
+            <td rowspan=2> Image Processing</td>
         </tr>
         <tr>
             <td>L3 Name B</td>
