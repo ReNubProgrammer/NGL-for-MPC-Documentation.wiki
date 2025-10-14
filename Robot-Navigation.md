@@ -45,10 +45,12 @@
 </table>
 
 <a name="fungsi-kerja"/>
+
 ## Introduction
 Fungsi robot berisi berbagai perintah yang dapat menjalankan dan mendapatkan data dari berbagai peripheral robot, seperti gerakan, sensor, dan aktuator.
 
 <a name="move"/>
+
 ## A. Move
 Move merupakan perintah yang dibuat untuk menggerakkan robot berdasarkan jarak. Satuan setiap nilai yang diberikan adalah centimeter (cm).
 Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat kartesius: x (maju/mundur), y (kanan/kiri), dan w (omega untuk rotasi).
