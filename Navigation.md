@@ -1,9 +1,8 @@
 <table>
     <thead>
         <tr>
-            <th>Layer 1</th>
+            <th rowspan=2>Table of Contents</th>
             <th>Layer 2</th>
-            <th>Layer 3</th>
         </tr>
     </thead>
     <tbody>
@@ -18,9 +17,6 @@
         <tr>
             <td rowspan=2>L2 Name B</td>
             <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
         </tr>
     </tbody>
 </table>
