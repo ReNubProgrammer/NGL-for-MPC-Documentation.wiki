@@ -11,16 +11,15 @@
     <tbody>
         <tr>
             <td rowspan=2>Balance Position</td>
+        </tr>
+        <tr>
             <td rowspan=3>Odometry</td>
+        </tr>
+        <tr>
             <td>Object Manipulation</td>
+        </tr>
+        <tr>
             <td rowspan=2> Image Processing</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
         </tr>
     </tbody>
 </table>
