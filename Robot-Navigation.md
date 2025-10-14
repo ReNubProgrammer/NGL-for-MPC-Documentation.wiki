@@ -13,10 +13,6 @@
             <td rowspan=2>Balance Position</td>
         </tr>
         <tr>
-            <td rowspan=3>Odometry</td>
-            <td>Tes1</td>
-        </tr>
-        <tr>
             <td>Object Manipulation</td>
         </tr>
         <tr>
