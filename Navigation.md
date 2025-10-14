@@ -2,21 +2,21 @@
 
 | Table of Contents |
 |---|---|
-| [Fungsi Kerja](#fungsi-kerja)   |
-| [A. Call](#call) |
-| [B. Delay](#delay)  | 
-| [C. Stop](#stop) |
-| [D. Jump](#jump) |
-| [Fungsi Robot](#fungsi-robot) |
-| [A. Move](#move) |
-| [B. Movesens](#movesens) |
-| [C. Movevel](#movevel) |
-| [D. Fklift](#fklift) |
-| [E. Linefol](#linefol) |
-| [F. Bal](#bal) |
-| [G. Balref](#balref) |
-| [H. Scan](#scan) |
-| [I. Color](#color) |
+| [Fungsi Kerja](#fungsi-kerja)   | |
+| [A. Call](#call) | |
+| [B. Delay](#delay)  | | 
+| [C. Stop](#stop) | |
+| [D. Jump](#jump) | |
+| [Fungsi Robot](#fungsi-robot) | |
+| [A. Move](#move) | |
+| [B. Movesens](#movesens) | |
+| [C. Movevel](#movevel) | |
+| [D. Fklift](#fklift) | |
+| [E. Linefol](#linefol) | |
+| [F. Bal](#bal) | |
+| [G. Balref](#balref) | |
+| [H. Scan](#scan) | |
+| [I. Color](#color) | |
 | [J. Rstheading](#rstheading) |
 
 Welcome to the NGL-for-MPC-Documentation wiki!
