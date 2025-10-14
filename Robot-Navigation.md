@@ -45,25 +45,19 @@
 </table>
 
 <a name="fungsi-kerja"/>
-
-# 2. Fungsi Robot
-
+## Introduction
 Fungsi robot berisi berbagai perintah yang dapat menjalankan dan mendapatkan data dari berbagai peripheral robot, seperti gerakan, sensor, dan aktuator.
 
 <a name="move"/>
-
 ## A. Move
+Move merupakan perintah yang dibuat untuk menggerakkan robot berdasarkan jarak. Satuan setiap nilai yang diberikan adalah centimeter (cm).
+Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat kartesius: x (maju/mundur), y (kanan/kiri), dan w (omega untuk rotasi).
+Untuk menentukan nilai positif atau negatif, letakkan robot di tengah koordinat kartesius di mana bagian depan sejajar dengan sumbu x positif. Nilai x positif untuk maju, negatif untuk mundur; y positif untuk kanan, negatif untuk kiri; w negatif untuk rotasi searah jarum jam.
 
-### Move merupakan perintah yang dibuat untuk menggerakkan robot berdasarkan jarak. Satuan setiap nilai yang diberikan adalah centimeter (cm).
-
-### Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat kartesius: x (maju/mundur), y (kanan/kiri), dan w (omega untuk rotasi).
-
-### Untuk menentukan nilai positif atau negatif, letakkan robot di tengah koordinat kartesius di mana bagian depan sejajar dengan sumbu x positif. Nilai x positif untuk maju, negatif untuk mundur; y positif untuk kanan, negatif untuk kiri; w negatif untuk rotasi searah jarum jam.
-
-***
-
-## Syntax:  
->`move xvalue yvalue wvalue`
+### Syntax:  
+```
+move xvalue yvalue wvalue
+```
 
 ### Penjelasan: 
 **value** - Jarak yang akan ditempuh oleh robot (cm).
