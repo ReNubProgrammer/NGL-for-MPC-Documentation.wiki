@@ -74,58 +74,86 @@ Penjelasan:
 <br>
 Program diatas digunakan untuk ...
 <br>
+
 <a name="movesens"/>
 
 ## B. Movesens
 
-### Movesens merupakan perintah yang akan menggerakkan robot dan berhenti jika parameter exit yang dipilih sudah memenuhi nilainya. Robot bergerak berdasarkan satuan kecepatan (cm/s) dan hanya untuk sumbu x dan y.
+Movesens merupakan perintah yang akan menggerakkan robot dan berhenti jika parameter exit yang dipilih sudah memenuhi nilainya. Robot bergerak berdasarkan satuan kecepatan (cm/s) dan hanya untuk sumbu x dan y.
 
-***
+1. Syntax:  
+```
+movesens xvalue yvalue parameter exit
+```
 
-## Syntax:  
->`movesens xvalue yvalue parameter exit`
+Penjelasan:
+<br>
+```value``` - Kecepatan yang akan diberikan ke robot (cm/s).  
+```parameter``` - Peripheral yang digunakan, e.g., `d5` untuk sensor jarak ke-5 atau `l2` untuk sensor garis ke-2.  
+```exit``` - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau bilangan biner (0/1) untuk sensor garis.
 
-### Penjelasan: 
-**value** - Kecepatan yang akan diberikan ke robot (cm/s).  
-**parameter** - Peripheral yang digunakan, e.g., `d5` untuk sensor jarak ke-5 atau `l2` untuk sensor garis ke-2.  
-**exit** - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau bilangan biner (0/1) untuk sensor garis.
+<br>
+**2. Example:**
+```
 
-***
+```
+Penjelasan:
+<br>
+Program diatas digunakan untuk ...
+<br>
 
 <a name="movevel"/>
 
 ## C. Movevel
 
-### Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
+Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
 
 ***
 
-## Syntax:  
->`movevel xvalue yvalue wvalue`
+**1. Syntax:**  
+```
+movevel xvalue yvalue wvalue
+```
+Penjelasan:
+<br> 
+```value``` - Kecepatan di sumbu x, y, dan w (cm/s).
 
-### Penjelasan: 
-**value** - Kecepatan di sumbu x, y, dan w (cm/s).
+<br>
+**2. Example:**
+```
 
-***
+```
+Penjelasan:
+<br>
+Program diatas digunakan untuk ...
+<br>
 
 <a name="fklift"/>
 
 ## D. Fklift
 
-### Mengendalikan forklift atau aktuator terkait (z untuk ketinggian, p untuk pergelangan, g untuk gripper, m untuk magazine).
+Mengendalikan forklift atau aktuator terkait (z untuk ketinggian, p untuk pergelangan, g untuk gripper, m untuk magazine).
 
-***
+**1. Syntax:**  
+```
+fklift zvalue pvalue gvalue mvalue
+```
+Penjelasan:
+<br> 
+```zvalue``` - Ketinggian forklift (mm, 0-315).  
+```pvalue``` - Sudut pergelangan (derajat, -90 hingga 90).  
+```gvalue``` - Sudut gripper (derajat, -90 hingga 90).  
+```mvalue``` - Posisi magazine (derajat, 0-130).
 
-## Syntax:  
->`fklift zvalue pvalue gvalue mvalue`
+<br>
+**2. Example:**
+```
 
-### Penjelasan: 
-**zvalue** - Ketinggian forklift (mm, 0-315).  
-**pvalue** - Sudut pergelangan (derajat, -90 hingga 90).  
-**gvalue** - Sudut gripper (derajat, -90 hingga 90).  
-**mvalue** - Posisi magazine (derajat, 0-130).
-
-***
+```
+Penjelasan:
+<br>
+Program diatas digunakan untuk ...
+<br>
 
 <a name="linefol"/>
 
