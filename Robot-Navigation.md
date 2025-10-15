@@ -58,13 +58,22 @@ Pergerakan robot dibagi menjadi 3 gerakan (Axis) yang berkaitan dengan koordinat
 <br>
 Untuk menentukan nilai positif atau negatif, letakkan robot di tengah koordinat kartesius di mana bagian depan sejajar dengan sumbu x positif. Nilai x positif untuk maju, negatif untuk mundur; y positif untuk kanan, negatif untuk kiri; w negatif untuk rotasi searah jarum jam.
 
-**Syntax:**  
+**1. Syntax:**  
 ```
 move xvalue yvalue wvalue
 ```
-Penjelasan:<br>
+Penjelasan:
+<br>
 ```value``` - Jarak yang akan ditempuh oleh robot (cm).
+<br>
+**2. Example:**
+```
 
+```
+Penjelasan:
+<br>
+Program diatas digunakan untuk ...
+<br>
 <a name="movesens"/>
 
 ## B. Movesens
