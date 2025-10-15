@@ -141,7 +141,6 @@ Penjelasan:
 `pvalue` - Sudut pergelangan (derajat, -90 hingga 90).  
 `gvalue` - Sudut gripper (derajat, -90 hingga 90).  
 `mvalue` - Posisi magazine (derajat, 0-130).
-
 <br>
 **2. Example:**
 ```
@@ -156,19 +155,26 @@ Program diatas digunakan untuk ...
 
 ## E. Linefol
 
-### Membuat robot mengikuti garis menggunakan sensor garis.
+Membuat robot mengikuti garis menggunakan sensor garis.
 
-***
+**1. Syntax:**  
+```
+linefol xvalue parameter exit
+```
+<br>
+Penjelasan: 
+`xvalue` - Kecepatan (cm/s).  
+`parameter` - Sensor yang digunakan, e.g., `ds` untuk sensor jarak depan.  
+`exit` - Nilai akhir untuk berhenti.
+<br>
+**2. Example:**
+```
 
-## Syntax:  
->`linefol xvalue parameter exit`
-
-### Penjelasan: 
-**xvalue** - Kecepatan (cm/s).  
-**parameter** - Sensor yang digunakan, e.g., `ds` untuk sensor jarak depan.  
-**exit** - Nilai akhir untuk berhenti.
-
-***
+```
+Penjelasan:
+<br>
+Program diatas digunakan untuk ...
+<br>
 
 <a name="bal"/>
 
