@@ -81,17 +81,16 @@ Program diatas digunakan untuk ...
 
 Movesens merupakan perintah yang akan menggerakkan robot dan berhenti jika parameter exit yang dipilih sudah memenuhi nilainya. Robot bergerak berdasarkan satuan kecepatan (cm/s) dan hanya untuk sumbu x dan y.
 
-1. Syntax:  
+**1. Syntax: ** 
 ```
 movesens xvalue yvalue parameter exit
 ```
 
 Penjelasan:
 <br>
-```value``` - Kecepatan yang akan diberikan ke robot (cm/s).  
-```parameter``` - Peripheral yang digunakan, e.g., `d5` untuk sensor jarak ke-5 atau `l2` untuk sensor garis ke-2.  
-```exit``` - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau bilangan biner (0/1) untuk sensor garis.
-
+`value` - Kecepatan yang akan diberikan ke robot (cm/s).  
+`parameter` - Peripheral yang digunakan, e.g., `d5` untuk sensor jarak ke-5 atau `l2` untuk sensor garis ke-2.  
+`exit` - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau bilangan biner (0/1) untuk sensor garis.
 <br>
 **2. Example:**
 ```
@@ -107,8 +106,6 @@ Program diatas digunakan untuk ...
 ## C. Movevel
 
 Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
-
-***
 
 **1. Syntax:**  
 ```
