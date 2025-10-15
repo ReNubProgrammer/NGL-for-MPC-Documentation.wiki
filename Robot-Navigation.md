@@ -114,7 +114,6 @@ movevel xvalue yvalue wvalue
 Penjelasan:
 <br> 
 `value` - Kecepatan di sumbu x, y, dan w (cm/s).
-
 <br>
 **2. Example:**
 ```
