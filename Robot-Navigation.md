@@ -81,7 +81,7 @@ Program diatas digunakan untuk ...
 
 Movesens merupakan perintah yang akan menggerakkan robot dan berhenti jika parameter exit yang dipilih sudah memenuhi nilainya. Robot bergerak berdasarkan satuan kecepatan (cm/s) dan hanya untuk sumbu x dan y.
 
-**1. Syntax: ** 
+**1. Syntax:** 
 ```
 movesens xvalue yvalue parameter exit
 ```
@@ -113,7 +113,7 @@ movevel xvalue yvalue wvalue
 ```
 Penjelasan:
 <br> 
-```value``` - Kecepatan di sumbu x, y, dan w (cm/s).
+`value` - Kecepatan di sumbu x, y, dan w (cm/s).
 
 <br>
 **2. Example:**
@@ -135,12 +135,13 @@ Mengendalikan forklift atau aktuator terkait (z untuk ketinggian, p untuk pergel
 ```
 fklift zvalue pvalue gvalue mvalue
 ```
+
 Penjelasan:
 <br> 
-```zvalue``` - Ketinggian forklift (mm, 0-315).  
-```pvalue``` - Sudut pergelangan (derajat, -90 hingga 90).  
-```gvalue``` - Sudut gripper (derajat, -90 hingga 90).  
-```mvalue``` - Posisi magazine (derajat, 0-130).
+`zvalue` - Ketinggian forklift (mm, 0-315).  
+`pvalue` - Sudut pergelangan (derajat, -90 hingga 90).  
+`gvalue` - Sudut gripper (derajat, -90 hingga 90).  
+`mvalue` - Posisi magazine (derajat, 0-130).
 
 <br>
 **2. Example:**
