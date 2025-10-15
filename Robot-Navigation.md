@@ -107,7 +107,7 @@ Program diatas digunakan untuk ...
 
 Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
 
-**1. Syntax:**  
+**1. Syntax:**
 ```
 movevel xvalue yvalue wvalue
 ```
