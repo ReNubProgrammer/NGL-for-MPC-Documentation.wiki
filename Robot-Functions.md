@@ -1,4 +1,3 @@
-<h1>Robot Functions</h1> 
 <table>
     <thead>
         <tr>
@@ -43,16 +42,16 @@
     </tbody>
 </table>
 
-## Introduction
+# Introduction
 
 Fungsi robot berisi berbagai perintah yang dapat menjalankan dan mendapatkan data dari berbagai peripheral robot, seperti gerakan, sensor, dan aktuator.
 
 <details>
     <summary>
-        <h2>Odometry</h2>
+        <h1>Odometry</h1>
     </summary>
 
-### Move by Distance
+## Move by Distance
 Move merupakan perintah yang dibuat untuk menggerakkan robot berdasarkan jarak. Satuan setiap nilai yang diberikan adalah centimeter (cm).
 
 Pergerakan robot dibagi menjadi 3 gerakan (_Axis_) yang berkaitan dengan koordinat kartesius: 
@@ -90,7 +89,7 @@ Penjelasan:
 Program diatas digunakan untuk ...
 <br>
 
-### Move until Sensor Activated
+## Move until Sensor Activated
 
 Movesens merupakan perintah yang akan menggerakkan robot dan berhenti jika parameter exit yang dipilih sudah memenuhi nilainya. Robot bergerak berdasarkan satuan kecepatan (cm/s) dan hanya untuk sumbu x dan y.
 
@@ -118,7 +117,7 @@ Penjelasan:
 Program diatas digunakan untuk ...
 <br>
 
-### Move with Velocity without Distance
+## Move with Velocity without Distance
 
 Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
 
@@ -151,9 +150,9 @@ Program diatas digunakan untuk ...
 </details>
 
 <details>
-    <summary> <h2>Balance Position</h2></summary>
+    <summary> <h1>Balance Position</h1></summary>
 
-### Balance the Robot
+## Balance the Robot
 
 Menyeimbangkan posisi robot terhadap dinding atau obstacle menggunakan sensor
 
@@ -177,7 +176,7 @@ Penjelasan:
 Program diatas digunakan untuk ...
 <br>
 
-### Balance for Further Reference
+## Balance for Further Reference
 
 Menyeimbangkan arah hadap robot untuk akurasi gerakan, menggunakan sensor jarak dan IMU
 
@@ -201,7 +200,7 @@ Penjelasan:
 Program diatas digunakan untuk ...
 
 
-### Reset the Robot Heading
+## Reset the Robot Heading
 Mengatur ulang arah hadap robot berdasarkan posisi saat ini
 
 **1. Syntax**  
@@ -226,9 +225,9 @@ Program diatas digunakan untuk ...
 </details>
 
 <details>
-    <summary> <h2>Object Manipulator</h2></summary>
+    <summary> <h1>Object Manipulator</h1></summary>
 
-### Forklift
+## Forklift
 
 Mengendalikan forklift atau aktuator terkait (`z` untuk ketinggian, `p` untuk pergelangan, `g` untuk gripper, `m` untuk magazine).
 
@@ -255,7 +254,7 @@ Penjelasan:
 Program diatas digunakan untuk ...
 <br>
 
-### Line Following
+## Line Following
 
 Membuat robot mengikuti garis menggunakan sensor garis.
 
