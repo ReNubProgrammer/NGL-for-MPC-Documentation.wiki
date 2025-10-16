@@ -3,6 +3,7 @@
 Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan fungsi, jeda waktu, penghentian, dan lompat ke label. Ini digunakan untuk mengontrol eksekusi program di NGL.
 
 <a name="call"/>
+
 ## A. Call
 Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Perintah ini dapat dilakukan di dalam fungsi manapun.
 
