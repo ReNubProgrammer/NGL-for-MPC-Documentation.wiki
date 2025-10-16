@@ -162,7 +162,8 @@ Membuat robot mengikuti garis menggunakan sensor garis.
 linefol xvalue parameter exit
 ```
 <br>
-Penjelasan: 
+Penjelasan:
+<br>
 `xvalue` - Kecepatan (cm/s).  
 `parameter` - Sensor yang digunakan, e.g., `ds` untuk sensor jarak depan.  
 `exit` - Nilai akhir untuk berhenti.
