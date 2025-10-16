@@ -1,5 +1,3 @@
-<h1>Image Processing</h1>
-
 <table>
     <thead>
         <tr>
