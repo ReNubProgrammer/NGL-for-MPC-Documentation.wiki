@@ -81,12 +81,14 @@ Penjelasan:
 **2. Example:**
 
 ```
-
+move x60 
+move y-25
+move x-60 y25 w-180
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk menggerakan robot ke depan 60cm, lalu bergerak ke kanan 25cm, dan kembali ke posisi semula secara diagonal dan menghadap 180° ke belakang. 
 <br>
 
 ## Move until Sensor Activated
@@ -103,18 +105,19 @@ Penjelasan:
 <br>
 - `value` - Kecepatan yang akan diberikan ke robot (cm/s).  
 - `parameter` - Peripheral yang digunakan, yaitu sensor jarak dengan `dn` dan sensor garis `ln`. Bisa merubah `n` dengan urutan sensor yang diinginkan.  
-- `exit` - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau bilangan biner (0/1) untuk sensor garis.
+- `exit` - Nilai syarat berakhirnya perintah, e.g., jarak (cm) untuk sensor jarak atau sejumlah garis yang ingin dituju (bilangan bulat) untuk sensor garis.
 <br>
 
 **2. Example:**
 
 ```
-
+movesens x5 d0 15
+movesens y-15 l3 2 
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk menggerakan robot ke depan dengan kecepatan 5cm/s, dan akan berhenti ketika sensor 0 sudah menyentuh nilai jarak 15cm. Lalu, robot bergerak ke kanan dengan kecepatan 15cm/s, dan berhenti jika sensor garis ke 4 sudah melewati 2 garis hitam.
 <br>
 
 ## Move with Velocity without Distance
@@ -124,23 +127,28 @@ Mirip dengan Move, tapi berdasarkan kecepatan (bukan jarak).
 **1. Syntax:**
 
 ```
+delay parameter
 movevel xvalue yvalue wvalue
 ```
 
 Penjelasan:
 <br>
+`parameter` - Diinputkan dengan sebuah nilai atau variable
 `value` - Kecepatan di sumbu x, y, dan w (cm/s).
 <br>
 
 **2. Example:**
 
 ```
-
+delay 2000
+> movevel x20
+delay 1000
+> movevel y-15 
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk menggerakan robot ke depan dengan kecepatan 20cm/s selama 2 detik. Lalu, robot bergerak ke kanan 15cm/s selama 1 detik.
 <br>
 
 <br>
@@ -154,7 +162,7 @@ Program diatas digunakan untuk ...
 
 ## Balance the Robot
 
-Menyeimbangkan posisi robot terhadap dinding atau obstacle menggunakan sensor
+Mendekatkan posisi robot dengan jarak terhadap dinding atau obstacle menggunakan sensor
 
 **1. Syntax**  
 ```
@@ -168,12 +176,16 @@ bal parameter offset
 **2. Example:**
 
 ```
-
+bal back
+> delay 1000
+bal right
+> delay 1000
+bal backleft
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk mendekatkan robot terhadap dinding belakang, lalu dinding kanan, dan kembali mendekatkan robot terhadap dinding belakang dan kiri.
 <br>
 
 ## Balance for Further Reference
@@ -192,12 +204,12 @@ balref parameter offset
 **2. Example:**
 
 ```
-
+balref backleft
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk menyeimbangkan/mensejajarkan posisi arah hadap robot dengan acuan dinding belakang dan kiri.
 
 
 ## Reset the Robot Heading
