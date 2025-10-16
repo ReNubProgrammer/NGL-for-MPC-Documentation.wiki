@@ -62,7 +62,7 @@ scan :3 varroom varobj varorder
 ## Color Detection (Unfinished)
 Mendeteksi warna menggunakan sensor
 
-### A. One Object Color
+### A. Single Object Color
 **1. Syntax**  
 ```
 color variable
