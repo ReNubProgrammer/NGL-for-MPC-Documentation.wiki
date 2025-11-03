@@ -141,9 +141,9 @@ Penjelasan:
 
 ```
 delay 2000
-> movevel x20
+ movevel x20
 delay 1000
-> movevel y-15 
+ movevel y-15 
 ```
 
 Penjelasan:
@@ -177,10 +177,11 @@ bal parameter offset
 
 ```
 bal back
-> delay 1000
+ delay 1000
 bal right
-> delay 1000
+ delay 1000
 bal backleft
+ delay 1000
 ```
 
 Penjelasan:
@@ -225,12 +226,12 @@ rstheading
 **2. Example:**
 
 ```
-
+rstheading
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk mengatur titik/derajat arah hadap robot saat ini sebagai titik arah hadap robot baru
 <br>
 
 ---
@@ -246,24 +247,27 @@ Mengendalikan forklift atau aktuator terkait (`z` untuk ketinggian, `p` untuk pe
 **1. Syntax:**  
 
 ```
-fklift zvalue pvalue gvalue mvalue
+fklift zvalue pvalue gvalue rvalue
 ```
 
 Penjelasan:
 - `zvalue` - Ketinggian forklift (mm, 0-315).  
 - `pvalue` - Sudut pergelangan (-90° hingga 90°).  
 - `gvalue` - Sudut gripper (-90° hingga 90°).  
-- `mvalue` - Posisi magazine (0°-130°).
+- `rvalue` - Posisi rotasi (-45° hingga 90°).
 
 **2. Example:**
 
 ```
-
+fklift z300 p0 g180 r0
+fklift z100
+fklift g40 
+fklift z200
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk menggerakan forklift ke posisi aman , lalu turun diketinggian 10cm dari lantai, dan menjapit benda kerja, lalu diangkat hingga 20cm diatas lantai
 <br>
 
 ## Line Following
@@ -273,11 +277,13 @@ Membuat robot mengikuti garis menggunakan sensor garis.
 **1. Syntax:**  
 
 ```
-linefol xvalue parameter exit
+ linefol vvalue parameter exit.
+
+ linefolw vvalue parameter exit.
 ```
 Penjelasan:
 
-- `xvalue` - Kecepatan (cm/s).
+- `vvalue` - Kecepatan (cm/s).
 - `parameter` - Sensor yang digunakan, e.g., `ds` untuk sensor jarak depan.
 - `exit` - Nilai akhir untuk berhenti.
 <br>
@@ -285,12 +291,12 @@ Penjelasan:
 **2. Example:**
 
 ```
-
+linefol v5 ds 8
 ```
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk ...
+Program diatas digunakan untuk 
 <br>
 
 ---
