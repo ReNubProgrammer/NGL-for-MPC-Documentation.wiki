@@ -88,7 +88,7 @@ move x-60 y25 w-180
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk menggerakan robot ke depan 60cm, lalu bergerak ke kanan 25cm, dan kembali ke posisi semula secara diagonal dan menghadap 180° ke belakang. 
+Program diatas digunakan untuk menggerakan robot ke depan 60cm, lalu bergerak ke kanan 25cm tanpa merubah arah hadap robot, dan kembali ke posisi semula secara diagonal dan menghadap arah robot 180° ke belakang. 
 <br>
 
 ## Move until Sensor Activated
@@ -242,7 +242,7 @@ Program diatas digunakan untuk mengatur titik/derajat arah hadap robot saat ini 
 
 ## Forklift
 
-Mengendalikan forklift atau aktuator terkait (`z` untuk ketinggian, `p` untuk pergelangan, `g` untuk gripper, `m` untuk magazine).
+Mengendalikan forklift atau aktuator terkait (`z` untuk ketinggian, `p` untuk pergelangan, `g` untuk gripper, `r` untuk Rotasi).
 
 **1. Syntax:**  
 
@@ -270,6 +270,31 @@ Penjelasan:
 Program diatas digunakan untuk menggerakan forklift ke posisi aman , lalu turun diketinggian 10cm dari lantai, dan menjapit benda kerja, lalu diangkat hingga 20cm diatas lantai
 <br>
 
+## Magazine
+
+Program ini berfungsi mengendalikan posisi Storage yang terpasang pada Robot MPC v.4.
+
+**1. Syntax:**  
+
+```
+mag rvalue lvalue 
+```
+
+Penjelasan:
+- `rvalue` - posisi Panjang Magazine Kanan (mm, 0-250).  
+- `lvalue` - posisi Panjang Magazine Kiri (mm, 0-250).  
+
+**2. Example:**
+
+```
+mag r100 l100
+```
+
+Penjelasan:
+<br>
+Program diatas digunakan untuk menggerakan magazine kanan dan kiri pada titik koordinat 10cm
+<br>
+
 ## Line Following
 
 Membuat robot mengikuti garis menggunakan sensor garis.
@@ -282,7 +307,8 @@ Membuat robot mengikuti garis menggunakan sensor garis.
  linefolw vvalue parameter exit.
 ```
 Penjelasan:
-
+- `linefol` - Mengikuti garis tanpa mengubah arah robot
+- `linefolw` - Mengikuti garis dengan merubah arah robot terhadap arah garis
 - `vvalue` - Kecepatan (cm/s).
 - `parameter` - Sensor yang digunakan, e.g., `ds` untuk sensor jarak depan.
 - `exit` - Nilai akhir untuk berhenti.
@@ -296,7 +322,7 @@ linefol v5 ds 8
 
 Penjelasan:
 <br>
-Program diatas digunakan untuk 
+Program diatas digunakan untuk mengikuti garis dengan kecepatan robot 5cm/s,  dan berhenti jika sensor depan(0) sudah menyentuh nilai jarak 8cm
 <br>
 
 ---
