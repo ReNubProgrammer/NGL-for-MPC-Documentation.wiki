@@ -5,14 +5,14 @@ Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan
 <a name="call"/>
 
 ## A. Call
-Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Perintah ini dapat dilakukan di dalam fungsi manapun.
+### Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Perintah ini dapat dilakukan di dalam fungsi manapun.
 
 ***
 
-## Syntax:  
+### Syntax:  
 >`call namafungsi`
 
-### Penjelasan: 
+#### Penjelasan: 
 **namafungsi** - Nama dari sebuah fungsi yang terdapat di "Function Name" pada "Program Entry".
 
 ***
@@ -25,10 +25,10 @@ Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Per
 
 ***
 
-## Syntax:  
+### Syntax:  
 >`delay parameter`
 
-### Penjelasan: 
+#### Penjelasan: 
 **parameter** - Diinputkan dengan sebuah nilai atau variabel (1000ms = 1second). 
 
 ***
