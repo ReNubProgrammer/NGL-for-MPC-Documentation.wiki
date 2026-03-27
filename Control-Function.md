@@ -29,7 +29,7 @@ Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Per
 >`delay parameter`
 
 ### Penjelasan: 
-**parameter** - Diinputkan dengan sebuah nilai atau variabel.
+**parameter** - Diinputkan dengan sebuah nilai atau variabel (1000ms = 1second). 
 
 ***
 
