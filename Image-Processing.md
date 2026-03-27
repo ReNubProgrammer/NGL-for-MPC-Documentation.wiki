@@ -60,7 +60,7 @@ scan :3 varroom varobj varorder
 <h2></h2>
 
 ## Color Detection (Unfinished)
-Mendeteksi warna menggunakan sensor
+Mendeteksi warna menggunakan camera
 
 ### A. Single Object Color
 **1. Syntax**  
