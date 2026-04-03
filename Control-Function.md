@@ -5,14 +5,14 @@ Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan
 <a name="call"/>
 
 ## A. Call
-### Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Perintah ini dapat dilakukan di dalam fungsi manapun.
+Memanggil sebuah fungsi yang terdapat pada "Program Entry" untuk dijalankan. Perintah ini dapat dilakukan di dalam fungsi manapun.
 
 ***
 
-### Syntax:  
+Syntax:  
 >`call namafungsi`
 
-#### Penjelasan: 
+ Penjelasan: 
 **namafungsi** - Nama dari sebuah fungsi yang terdapat di "Function Name" pada "Program Entry".
 
 ***
@@ -21,14 +21,14 @@ Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan
 
 ## B. Delay
 
-### Memberikan jeda waktu pada suatu program dalam satuan mikrosekon (ms).
+Memberikan jeda waktu pada suatu program dalam satuan mikrosekon (ms).
 
 ***
 
-### Syntax:  
+Syntax:  
 >`delay parameter`
 
-#### Penjelasan: 
+Penjelasan: 
 **parameter** - Diinputkan dengan sebuah nilai atau variabel (1000ms = 1second). 
 
 ***
@@ -37,11 +37,11 @@ Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan
 
 ## C. Stop
 
-### Memberhentikan keseluruhan program NGL di LabVIEW.
+Memberhentikan keseluruhan program NGL di LabVIEW.
 
 ***
 
-## Syntax:  
+ Syntax:  
 > // Blok program  
 >> `stop`
 
@@ -51,15 +51,19 @@ Fungsi kerja mencakup perintah untuk mengelola alur program, seperti pemanggilan
 
 ## D. Jump
 
-### Melakukan lompat ke label tertentu dalam program untuk pengulangan tanpa kondisi.
+ Melakukan lompat ke label tertentu dalam program untuk pengulangan tanpa kondisi.
 
 ***
 
-## Syntax:  
+ Syntax:  
 >`label: //Blok program`  
 >> `jump label`
 
-### Penjelasan: 
+ Penjelasan: 
 **label** - Nama label sebagai tanda lompat.
 
 ***
+
+# 2. Costomize Sequential
+
+
